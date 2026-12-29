@@ -2,6 +2,8 @@
 
 I'm a developer from Argentina, studying at UTN FRGP. I design, build and release my own products across mobile, web, desktop and backend, and I'm focusing on **AI features that do a real job inside an app**.
 
+**[Contact me on LinkedIn](https://www.linkedin.com/in/thiago-b-411976359/)**
+
 ## POP Time
 
 **Track the shows and movies you watch, together with your friends.** One Flutter codebase for iPhone, Android, tablets, Mac and the web, with its own backend.
